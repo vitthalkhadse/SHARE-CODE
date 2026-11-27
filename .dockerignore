@@ -1,4 +1,9 @@
+<<<<<<< HEAD
 node_modules
 dist
 backend/data/messages.json
 .env
+=======
+.env
+node_modules
+>>>>>>> 22d65718dab5907c4989a5db470f0c6e81dab606

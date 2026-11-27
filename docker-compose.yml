@@ -1,6 +1,26 @@
+<<<<<<< HEAD
 services:
   portfolio:
     build: .
     ports: ["4000:4000"]
     volumes: ["./backend/data:/app/backend/data"]
     restart: unless-stopped
+=======
+
+services:
+  database:
+    image: postgres:17
+    container_name: sharecode-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: sharecode
+      POSTGRES_USER: sharecode_user
+      POSTGRES_PASSWORD: change_this_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
+>>>>>>> 22d65718dab5907c4989a5db470f0c6e81dab606
