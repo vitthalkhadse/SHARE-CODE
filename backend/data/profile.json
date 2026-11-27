@@ -1,0 +1,35 @@
+{
+  "name": "Vitthal Khadse",
+  "role": "Aspiring DevOps & Cloud Engineer",
+  "location": "Shegaon, Maharashtra",
+  "tagline": "I learn by building: Linux, Docker, CI/CD and the cloud, one real project at a time.",
+  "about": "Computer applications student from Shegaon. I am working towards becoming a DevOps engineer, and I put what I learn into projects I can ship, break and fix on my own.",
+  "links": {
+    "github": "https://github.com/vitthalkhadse",
+    "x": "https://x.com/vs4201676452620",
+    "email": "vitthalkhadse74@gmail.com",
+    "linkedin": ""
+  },
+  "pipeline": [
+    { "stage": "Linux & sysadmin", "status": "running" },
+    { "stage": "Git & GitHub", "status": "passed" },
+    { "stage": "Docker", "status": "running" },
+    { "stage": "CI/CD with GitHub Actions", "status": "running" },
+    { "stage": "AWS fundamentals", "status": "queued" },
+    { "stage": "Kubernetes", "status": "queued" }
+  ],
+  "skills": {
+    "Frontend": ["HTML", "CSS", "JavaScript", "React", "Vite", "Tailwind"],
+    "Backend": ["Node.js", "Express", "PostgreSQL", "Socket.IO"],
+    "DevOps": ["Linux", "Docker", "Git", "GitHub Actions", "AWS (learning)", "Kubernetes (learning)"]
+  },
+  "projects": [
+    { "name": "ShareCode", "summary": "Collaborative code editor in the browser. Several people edit the same file at once and see each other's changes live.",
+      "stack": ["React", "Vite", "Node.js", "Express", "PostgreSQL", "Socket.IO", "Yjs", "Docker"],
+      "repo": "https://github.com/vitthalkhadse/SHARE-CODE" },
+    { "name": "Web Terminal", "summary": "A terminal that runs in the browser. Keystrokes travel over WebSocket to a real shell on the server.",
+      "stack": ["xterm.js", "WebSocket", "node-pty", "Node.js"], "repo": "" },
+    { "name": "Notes app on Docker", "summary": "A small notes website built to practise containers, Git and GitHub from start to finish.",
+      "stack": ["Docker", "Git", "GitHub"], "repo": "" }
+  ]
+}

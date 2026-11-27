@@ -1,0 +1,6 @@
+services:
+  portfolio:
+    build: .
+    ports: ["4000:4000"]
+    volumes: ["./backend/data:/app/backend/data"]
+    restart: unless-stopped
